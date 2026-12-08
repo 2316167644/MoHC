@@ -1,0 +1,5 @@
+# QRHead top-16 head set for RankMistral-7B (selected on BEIR NQ)
+
+attn_head_set: "15-1,16-12,15-7,16-22,14-23,16-7,18-22,16-29,15-10,14-21,14-26,18-11,15-8,19-16,16-21,15-16"  # top16
+model_base_class: "RankMistral-7B"
+model_name_or_path: "model/rankmistral-7b"

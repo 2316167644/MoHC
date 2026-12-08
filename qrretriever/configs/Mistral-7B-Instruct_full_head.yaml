@@ -1,0 +1,5 @@
+# Default configuration for Mistral-7B-Instruct (Full Heads)
+
+attn_head_set: "full_heads"
+model_base_class: "Mistral-7B-Instruct"
+model_name_or_path: "model/mistral-7b-instruct"

@@ -1,0 +1,5 @@
+# Default configuration
+
+attn_head_set: "full_heads"
+model_base_class: "Llama-3.1-8B-Instruct"
+model_name_or_path: "model/llama-3.1-8b-instruct"

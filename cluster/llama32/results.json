@@ -1,0 +1,5510 @@
+{
+  "num_clusters": 2,
+  "cluster_assignments": [
+    {
+      "query_id": "812351",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "124442",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "291894",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1168081",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "989035",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "476323",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "65790",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "727065",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "227643",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "534278",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "124401",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "44991",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "373996",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1039440",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "681653",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "917052",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "918952",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "671173",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "611920",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "43262",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "494671",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "616511",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "767763",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "826493",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1162752",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "973099",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "548683",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "589887",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "885894",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "84458",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "925064",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "789510",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "155902",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "841218",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "908575",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "843568",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "728325",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "402320",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "104359",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "219619",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "201291",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1151808",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "23707",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "902573",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "926423",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "196423",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "409956",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "430956",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "534958",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "775645",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "941482",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "643247",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "699120",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1043380",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "275401",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "103679",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "655045",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1024999",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "401961",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "903224",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "108797",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "301645",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "261119",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1078180",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1027057",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "678887",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "125269",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "992965",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "497327",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "953276",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1052550",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "156306",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "852653",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "268187",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "682570",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "356262",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "813082",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "125711",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "556897",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "463934",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "619860",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "616671",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1032280",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "87700",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "635592",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "855977",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "145736",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "179539",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1171971",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "262637",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "508859",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1180883",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "559450",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "941882",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1029293",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "246973",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "897070",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "681857",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "350143",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "946171",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "741282",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "683153",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1174460",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "153381",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "10804",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "918201",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "183675",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "275204",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "962881",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "823357",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "107052",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "922035",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "360889",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "723263",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "480952",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "764721",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "739235",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1025833",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "400832",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "684248",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "330252",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "317204",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "432207",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1071233",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "971128",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "229232",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "838946",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "31299",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1160463",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "525728",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "158009",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "405302",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "175850",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1138920",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "157241",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "160329",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "321357",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1147510",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "176256",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1183918",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "851829",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "517912",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "304877",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "130876",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "535725",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "291601",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "305758",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "926093",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "440884",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "573947",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "869208",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "149203",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "516503",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "500404",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "389592",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "469701",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "164684",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "966552",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "909169",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "662471",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "409529",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "658762",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "773481",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "493843",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "30862",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "787550",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "981195",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "538501",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "760251",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "922076",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "810754",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "568651",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "633650",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "460652",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "249747",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "333112",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "552913",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "972391",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "431774",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "958822",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "913179",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "994682",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "566537",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "655805",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "290034",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "928371",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "959726",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1028778",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "838562",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "186623",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "719130",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "336485",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "7119",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "123327",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1032662",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "398479",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "754382",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "941661",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1167152",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1006683",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "604499",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "845526",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "977888",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "320929",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "305632",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1155885",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1024316",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "34825",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "710156",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "295962",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "726655",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "485878",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "24553",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "304592",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "342877",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "748504",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "790739",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "987394",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "477505",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "548260",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "471250",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1156336",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "18186",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1032442",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1015883",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "353307",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "883843",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1012488",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "890813",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "714976",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1152433",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "659160",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "241202",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "735186",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "827985",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "311626",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "174676",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "65303",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "337340",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "725848",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "707196",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "303889",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1048399",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "279472",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "724563",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1155860",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "391566",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "936130",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "616008",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1072193",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "692431",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "979995",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "720362",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "477458",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "652184",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "201343",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "644474",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "531431",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "614713",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "570913",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "365563",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "688938",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "972606",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "397044",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "121622",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "303831",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "794899",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1172804",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1154432",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "886776",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "65035",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "638674",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "234458",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "436887",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1051576",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "116175",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "59990",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "324542",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "838664",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "698248",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "456038",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1034954",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "663093",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "506592",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "125513",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "512170",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "91985",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "638060",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "490136",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "846431",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1020538",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "913636",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "945130",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "453641",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "80532",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "66519",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "599182",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "541082",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "593804",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "661282",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "953547",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "603897",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "971019",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "930085",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "673739",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "852369",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "447723",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1164214",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "604562",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "369619",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1053029",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "736689",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "449647",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "518769",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1176907",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "389324",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "321562",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "185549",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "99254",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "925415",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "673892",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "334519",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "927690",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "14358",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "601963",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "886883",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "398429",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1168223",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "737147",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "633220",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1003663",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "988281",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "365775",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "348960",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "496050",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "56070",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "635719",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "839336",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "640581",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "748012",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "423851",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "428796",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "82863",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "789575",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "85052",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "54339",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "823661",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "151884",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "19232",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "26128",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "229404",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1015920",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1044512",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "503182",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1160066",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "371237",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "236421",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "926939",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "968424",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1167343",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "627476",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "753028",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "76149",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "488499",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "836176",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "914319",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "418092",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "317679",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "601157",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "789458",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "911864",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "142510",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "230781",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "614980",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "717967",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "934745",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "424020",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "42272",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "623894",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1006770",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "75635",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "604376",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "951427",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1025906",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1177462",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "732362",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "515267",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "733226",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "738669",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "107372",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1171945",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "652333",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1069229",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1053038",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "214376",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "683933",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "427208",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "975839",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "336672",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "598722",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "553051",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "222591",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "41348",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "957031",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "307296",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "550801",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "758294",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "617442",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "857453",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "975917",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "188330",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "86333",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "256873",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "209228",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "572530",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "11208",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "916474",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "24131",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "912307",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "417955",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "629741",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "835385",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "439958",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "634394",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1043988",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "130531",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "784786",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "695406",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "757726",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "556494",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "433561",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "266384",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "845820",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "781348",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "954634",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "609608",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "227461",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1060517",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "667283",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1160389",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "986668",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "38911",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "136685",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1149667",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "728588",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1042047",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "702139",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1006937",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "35728",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1145433",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "305877",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "136566",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "277482",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "291184",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "865583",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "188091",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1014647",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1169217",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "553712",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "791979",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "445889",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "981232",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "934195",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "656176",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "252354",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "761396",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "873007",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "499550",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "512839",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "521803",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "173808",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "142881",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "924751",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "607226",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1142931",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "798201",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "726767",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "317999",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "112188",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "265351",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "978662",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1010211",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "59781",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "642981",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1166687",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "205779",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "729800",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "140099",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "294316",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "981380",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "201761",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "596921",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "760823",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "235520",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "903881",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "984376",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "731118",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "593424",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "837392",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "476650",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1159343",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "188874",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "167869",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "804583",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "924541",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "256072",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "31039",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "194453",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "280730",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "40706",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1012265",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "193630",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "149862",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "970555",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "522852",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1173712",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "848594",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "156760",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "669615",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1076678",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "434020",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "363462",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "717319",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "601397",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "480828",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "359587",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "291156",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "501832",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "643349",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "710061",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "233451",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "834068",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "27369",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "788650",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "417928",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1002354",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "407086",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "268018",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "199638",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "399508",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1076314",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "915085",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "49339",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1143050",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "823214",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "921868",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1144126",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "561838",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "626244",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "138703",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "512644",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "314998",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "586906",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1006481",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "131112",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1142075",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "614441",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "754846",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "928821",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "298362",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "694616",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "170642",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "564717",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "686565",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "377714",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "923690",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1037992",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "149279",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "784801",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "965802",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "547906",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "164810",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "691564",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "17624",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "590119",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "294083",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "602736",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "544482",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "797435",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "517527",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "559289",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1053977",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "841819",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "884486",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "199925",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "870948",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "733934",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1161592",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1139527",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "893071",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "716569",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "614137",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1019804",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "119385",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1173467",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "400391",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "684294",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "80938",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "21595",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "439921",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "776186",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "649617",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "478468",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "384467",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "50063",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "384723",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "67725",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "30482",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "791975",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "553426",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "731845",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1175462",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "440924",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "646565",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "320467",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1151561",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "902896",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "469977",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "698800",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "406924",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1024345",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "506513",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1150176",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "301892",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "686195",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1010434",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "233164",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1175059",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "95000",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "56896",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1011883",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "273733",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "280644",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "419361",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "455395",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "149019",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "505028",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "287187",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "242721",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "28115",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "875531",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "619221",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "498884",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "66086",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "748171",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "695977",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1172242",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "335703",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "710405",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "835375",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "769038",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "174986",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "96729",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "611320",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "320707",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "700282",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "600107",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "490036",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "170064",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "101607",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "71299",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "930866",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1021134",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "93435",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "503418",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "10345",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "674153",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "840463",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "270133",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "812050",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "769591",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "997181",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "37990",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "128016",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "803471",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "471021",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1162663",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "592132",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "299130",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "683502",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1182386",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "94689",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1034841",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1161863",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "752210",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "820954",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "367037",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1052969",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "201745",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "665053",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "54071",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "776481",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "929374",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1082101",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "77439",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "4840",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "88734",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "166957",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "650947",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1143811",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "635024",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "303968",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "106306",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "757882",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "510401",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "694966",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1185052",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "327253",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "862295",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "409189",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "610171",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "234328",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "137491",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "921753",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "630648",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "942073",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "811906",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "264370",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1165680",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1061157",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1184879",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "847537",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1032819",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1181370",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "645587",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "434692",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "185367",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "476769",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "928431",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "894464",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "990147",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "957099",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "680811",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "794008",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "839140",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1178435",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "772221",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "103785",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "404785",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "574920",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "885530",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "40080",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "628966",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "215627",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "989843",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "634026",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "417367",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "602289",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "925165",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "836676",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "778085",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1009600",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "286207",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "112801",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "433744",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "852885",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "902921",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "687050",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "863291",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "553459",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "118322",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "132619",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "805543",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1005364",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "122817",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "221758",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "881292",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "653145",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1147272",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "789459",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "231162",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1177709",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "540459",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "37066",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "10535",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "713914",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "837620",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "675883",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "629348",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "979510",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "600454",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "824154",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "944771",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "938243",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "413914",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "285730",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "491537",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "476051",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "398700",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "751028",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "777797",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "687000",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "514579",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "51962",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "726108",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "25834",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1161252",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "544752",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1010280",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "879123",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "507650",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "97365",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "616137",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1044133",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "261136",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "750274",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "788745",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "990395",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "169819",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "150813",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "65514",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "800449",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "153546",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "184981",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "454308",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "350809",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "171338",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "952865",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "561989",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "729159",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "715503",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "757174",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "300879",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "331395",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "590222",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "47845",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "762858",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1146842",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "576307",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "325769",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "252394",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "711171",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "120288",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "928188",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "569147",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "589101",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "364362",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1176109",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "50867",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "752791",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "830488",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "512366",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "254295",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "297728",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1005104",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "969319",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1050574",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "975609",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "876706",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "665718",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "634211",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "557006",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "862169",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "930966",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "869789",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "162355",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "713338",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "931213",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "182339",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "918813",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "643420",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "828811",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "997788",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "455234",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1172555",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "93292",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "568913",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "506296",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "870663",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1143424",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "24344",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "755211",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "267224",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "193092",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "602813",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "845753",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "577136",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "25423",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "611318",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "773261",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "614616",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "89761",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "915991",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "426782",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "334780",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1062955",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "316661",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "883645",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1137295",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "50162",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "611047",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "421176",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "625293",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1153613",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "161998",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "266518",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "285024",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "178324",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "490360",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "59716",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "160001",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "389244",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "804247",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1019398",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "841898",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "17124",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1184312",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "60606",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1183297",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "593829",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "567888",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1076493",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "673013",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "176653",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "145793",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "813753",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "654513",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "279006",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "413232",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "312094",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "548056",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "793255",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "125454",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "948259",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "964834",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "305268",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "389048",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "237749",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "146679",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "668257",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "852039",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "174405",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "701317",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "544488",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "265548",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "491332",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "917257",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "439682",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "120846",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "786020",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "980754",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "795648",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "727304",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "743283",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "923910",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "663685",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "770254",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1013807",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "883337",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "633871",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "228838",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "433794",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "978401",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "692043",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "208369",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "995455",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "139652",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "724794",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "20435",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "823467",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "392078",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "493345",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "779543",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "592859",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "564639",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "688742",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "982033",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "865907",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "923225",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "133558",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "433042",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "401486",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "380102",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "860460",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1153824",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "315069",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "811690",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "683766",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "141529",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "417431",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "165220",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "166532",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "121441",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "13354",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "108640",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "910597",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "548910",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "1167189",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "802801",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "1042447",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "490278",
+      "cluster_id": 2
+    },
+    {
+      "query_id": "553999",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "995179",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "992131",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "556802",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "112698",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "728059",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "897916",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "698976",
+      "cluster_id": 1
+    },
+    {
+      "query_id": "502243",
+      "cluster_id": 2
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": 1,
+      "num_queries": 697,
+      "top64_heads": [
+        {
+          "layer": 10,
+          "head": 26,
+          "score": 0.3552643358707428
+        },
+        {
+          "layer": 8,
+          "head": 20,
+          "score": 0.354176789522171
+        },
+        {
+          "layer": 8,
+          "head": 13,
+          "score": 0.35028818249702454
+        },
+        {
+          "layer": 10,
+          "head": 9,
+          "score": 0.3318035304546356
+        },
+        {
+          "layer": 10,
+          "head": 1,
+          "score": 0.33158615231513977
+        },
+        {
+          "layer": 6,
+          "head": 11,
+          "score": 0.3252314031124115
+        },
+        {
+          "layer": 5,
+          "head": 11,
+          "score": 0.32378554344177246
+        },
+        {
+          "layer": 8,
+          "head": 17,
+          "score": 0.320837140083313
+        },
+        {
+          "layer": 8,
+          "head": 19,
+          "score": 0.31950947642326355
+        },
+        {
+          "layer": 7,
+          "head": 12,
+          "score": 0.3189312815666199
+        },
+        {
+          "layer": 8,
+          "head": 31,
+          "score": 0.3174254894256592
+        },
+        {
+          "layer": 8,
+          "head": 21,
+          "score": 0.31124842166900635
+        },
+        {
+          "layer": 10,
+          "head": 15,
+          "score": 0.30544042587280273
+        },
+        {
+          "layer": 10,
+          "head": 20,
+          "score": 0.30499789118766785
+        },
+        {
+          "layer": 12,
+          "head": 13,
+          "score": 0.30426254868507385
+        },
+        {
+          "layer": 10,
+          "head": 14,
+          "score": 0.30393487215042114
+        },
+        {
+          "layer": 10,
+          "head": 13,
+          "score": 0.3036694824695587
+        },
+        {
+          "layer": 12,
+          "head": 15,
+          "score": 0.3029309809207916
+        },
+        {
+          "layer": 12,
+          "head": 2,
+          "score": 0.30119481682777405
+        },
+        {
+          "layer": 10,
+          "head": 23,
+          "score": 0.298451691865921
+        },
+        {
+          "layer": 14,
+          "head": 22,
+          "score": 0.2957432270050049
+        },
+        {
+          "layer": 14,
+          "head": 14,
+          "score": 0.2935006022453308
+        },
+        {
+          "layer": 13,
+          "head": 20,
+          "score": 0.2929358184337616
+        },
+        {
+          "layer": 8,
+          "head": 24,
+          "score": 0.2841285169124603
+        },
+        {
+          "layer": 14,
+          "head": 11,
+          "score": 0.28188788890838623
+        },
+        {
+          "layer": 5,
+          "head": 9,
+          "score": 0.2802441716194153
+        },
+        {
+          "layer": 10,
+          "head": 30,
+          "score": 0.27236515283584595
+        },
+        {
+          "layer": 9,
+          "head": 21,
+          "score": 0.2722204327583313
+        },
+        {
+          "layer": 14,
+          "head": 15,
+          "score": 0.2721060812473297
+        },
+        {
+          "layer": 8,
+          "head": 30,
+          "score": 0.2709531784057617
+        },
+        {
+          "layer": 13,
+          "head": 21,
+          "score": 0.2675618529319763
+        },
+        {
+          "layer": 12,
+          "head": 0,
+          "score": 0.2666933536529541
+        },
+        {
+          "layer": 7,
+          "head": 5,
+          "score": 0.2666409909725189
+        },
+        {
+          "layer": 13,
+          "head": 11,
+          "score": 0.2658953368663788
+        },
+        {
+          "layer": 14,
+          "head": 9,
+          "score": 0.2658776342868805
+        },
+        {
+          "layer": 15,
+          "head": 30,
+          "score": 0.2649049758911133
+        },
+        {
+          "layer": 13,
+          "head": 2,
+          "score": 0.26429158449172974
+        },
+        {
+          "layer": 15,
+          "head": 29,
+          "score": 0.26331499218940735
+        },
+        {
+          "layer": 15,
+          "head": 21,
+          "score": 0.2630768418312073
+        },
+        {
+          "layer": 14,
+          "head": 12,
+          "score": 0.26227039098739624
+        },
+        {
+          "layer": 11,
+          "head": 22,
+          "score": 0.25913384556770325
+        },
+        {
+          "layer": 15,
+          "head": 20,
+          "score": 0.25890836119651794
+        },
+        {
+          "layer": 14,
+          "head": 21,
+          "score": 0.258507639169693
+        },
+        {
+          "layer": 11,
+          "head": 25,
+          "score": 0.2577129900455475
+        },
+        {
+          "layer": 11,
+          "head": 27,
+          "score": 0.25728127360343933
+        },
+        {
+          "layer": 8,
+          "head": 12,
+          "score": 0.25676998496055603
+        },
+        {
+          "layer": 14,
+          "head": 3,
+          "score": 0.2566394805908203
+        },
+        {
+          "layer": 10,
+          "head": 11,
+          "score": 0.25631800293922424
+        },
+        {
+          "layer": 14,
+          "head": 30,
+          "score": 0.2546343505382538
+        },
+        {
+          "layer": 14,
+          "head": 28,
+          "score": 0.2542003095149994
+        },
+        {
+          "layer": 15,
+          "head": 22,
+          "score": 0.25410881638526917
+        },
+        {
+          "layer": 14,
+          "head": 20,
+          "score": 0.25397220253944397
+        },
+        {
+          "layer": 8,
+          "head": 18,
+          "score": 0.25380173325538635
+        },
+        {
+          "layer": 14,
+          "head": 29,
+          "score": 0.25341567397117615
+        },
+        {
+          "layer": 14,
+          "head": 26,
+          "score": 0.2533951699733734
+        },
+        {
+          "layer": 10,
+          "head": 24,
+          "score": 0.2531382441520691
+        },
+        {
+          "layer": 11,
+          "head": 18,
+          "score": 0.25300857424736023
+        },
+        {
+          "layer": 10,
+          "head": 10,
+          "score": 0.25213623046875
+        },
+        {
+          "layer": 12,
+          "head": 29,
+          "score": 0.2520190477371216
+        },
+        {
+          "layer": 6,
+          "head": 8,
+          "score": 0.2502326965332031
+        },
+        {
+          "layer": 11,
+          "head": 12,
+          "score": 0.25009554624557495
+        },
+        {
+          "layer": 11,
+          "head": 20,
+          "score": 0.24912963807582855
+        },
+        {
+          "layer": 13,
+          "head": 1,
+          "score": 0.24835900962352753
+        },
+        {
+          "layer": 10,
+          "head": 22,
+          "score": 0.2476048469543457
+        }
+      ],
+      "head_pool": [
+        [
+          10,
+          26
+        ],
+        [
+          8,
+          20
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          8,
+          19
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          8,
+          31
+        ],
+        [
+          8,
+          21
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          10,
+          20
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          12,
+          15
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          10,
+          23
+        ],
+        [
+          14,
+          22
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          13,
+          20
+        ],
+        [
+          8,
+          24
+        ],
+        [
+          14,
+          11
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          10,
+          30
+        ],
+        [
+          9,
+          21
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          8,
+          30
+        ],
+        [
+          13,
+          21
+        ],
+        [
+          12,
+          0
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          13,
+          11
+        ],
+        [
+          14,
+          9
+        ],
+        [
+          15,
+          30
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          15,
+          29
+        ],
+        [
+          15,
+          21
+        ],
+        [
+          14,
+          12
+        ],
+        [
+          11,
+          22
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          14,
+          21
+        ],
+        [
+          11,
+          25
+        ],
+        [
+          11,
+          27
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          14,
+          3
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          14,
+          30
+        ],
+        [
+          14,
+          28
+        ],
+        [
+          15,
+          22
+        ],
+        [
+          14,
+          20
+        ],
+        [
+          8,
+          18
+        ],
+        [
+          14,
+          29
+        ],
+        [
+          14,
+          26
+        ],
+        [
+          10,
+          24
+        ],
+        [
+          11,
+          18
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          12,
+          29
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          11,
+          20
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          10,
+          22
+        ]
+      ],
+      "head_set_method": "query_rerank_generate"
+    },
+    {
+      "cluster_id": 2,
+      "num_queries": 303,
+      "top64_heads": [
+        {
+          "layer": 5,
+          "head": 10,
+          "score": 0.48677217960357666
+        },
+        {
+          "layer": 7,
+          "head": 14,
+          "score": 0.45083296298980713
+        },
+        {
+          "layer": 1,
+          "head": 23,
+          "score": 0.44434854388237
+        },
+        {
+          "layer": 4,
+          "head": 16,
+          "score": 0.439725399017334
+        },
+        {
+          "layer": 8,
+          "head": 23,
+          "score": 0.4262978136539459
+        },
+        {
+          "layer": 7,
+          "head": 25,
+          "score": 0.40195441246032715
+        },
+        {
+          "layer": 5,
+          "head": 5,
+          "score": 0.3972255289554596
+        },
+        {
+          "layer": 5,
+          "head": 1,
+          "score": 0.39428749680519104
+        },
+        {
+          "layer": 7,
+          "head": 15,
+          "score": 0.3940974473953247
+        },
+        {
+          "layer": 4,
+          "head": 19,
+          "score": 0.39144331216812134
+        },
+        {
+          "layer": 2,
+          "head": 5,
+          "score": 0.390196830034256
+        },
+        {
+          "layer": 7,
+          "head": 13,
+          "score": 0.38446709513664246
+        },
+        {
+          "layer": 2,
+          "head": 26,
+          "score": 0.38348153233528137
+        },
+        {
+          "layer": 5,
+          "head": 7,
+          "score": 0.38247576355934143
+        },
+        {
+          "layer": 1,
+          "head": 21,
+          "score": 0.37199118733406067
+        },
+        {
+          "layer": 7,
+          "head": 26,
+          "score": 0.36986082792282104
+        },
+        {
+          "layer": 5,
+          "head": 22,
+          "score": 0.35889777541160583
+        },
+        {
+          "layer": 2,
+          "head": 20,
+          "score": 0.35884425044059753
+        },
+        {
+          "layer": 6,
+          "head": 14,
+          "score": 0.3536534905433655
+        },
+        {
+          "layer": 7,
+          "head": 24,
+          "score": 0.34982749819755554
+        },
+        {
+          "layer": 7,
+          "head": 23,
+          "score": 0.3458479046821594
+        },
+        {
+          "layer": 6,
+          "head": 8,
+          "score": 0.34559565782546997
+        },
+        {
+          "layer": 0,
+          "head": 9,
+          "score": 0.3443014323711395
+        },
+        {
+          "layer": 3,
+          "head": 12,
+          "score": 0.34325650334358215
+        },
+        {
+          "layer": 6,
+          "head": 27,
+          "score": 0.3407779932022095
+        },
+        {
+          "layer": 6,
+          "head": 12,
+          "score": 0.340278685092926
+        },
+        {
+          "layer": 4,
+          "head": 8,
+          "score": 0.33691656589508057
+        },
+        {
+          "layer": 4,
+          "head": 6,
+          "score": 0.3347347676753998
+        },
+        {
+          "layer": 7,
+          "head": 27,
+          "score": 0.3297107517719269
+        },
+        {
+          "layer": 10,
+          "head": 21,
+          "score": 0.3274981677532196
+        },
+        {
+          "layer": 6,
+          "head": 31,
+          "score": 0.32680073380470276
+        },
+        {
+          "layer": 3,
+          "head": 27,
+          "score": 0.32250362634658813
+        },
+        {
+          "layer": 3,
+          "head": 13,
+          "score": 0.3224593698978424
+        },
+        {
+          "layer": 5,
+          "head": 0,
+          "score": 0.3195752501487732
+        },
+        {
+          "layer": 4,
+          "head": 15,
+          "score": 0.3161656856536865
+        },
+        {
+          "layer": 5,
+          "head": 8,
+          "score": 0.314686119556427
+        },
+        {
+          "layer": 5,
+          "head": 23,
+          "score": 0.31209713220596313
+        },
+        {
+          "layer": 8,
+          "head": 22,
+          "score": 0.31199273467063904
+        },
+        {
+          "layer": 6,
+          "head": 30,
+          "score": 0.31127792596817017
+        },
+        {
+          "layer": 3,
+          "head": 2,
+          "score": 0.3103145956993103
+        },
+        {
+          "layer": 7,
+          "head": 21,
+          "score": 0.3077102601528168
+        },
+        {
+          "layer": 8,
+          "head": 16,
+          "score": 0.3057508170604706
+        },
+        {
+          "layer": 15,
+          "head": 0,
+          "score": 0.3052930533885956
+        },
+        {
+          "layer": 2,
+          "head": 14,
+          "score": 0.3035091757774353
+        },
+        {
+          "layer": 2,
+          "head": 6,
+          "score": 0.3011923134326935
+        },
+        {
+          "layer": 11,
+          "head": 5,
+          "score": 0.30096861720085144
+        },
+        {
+          "layer": 7,
+          "head": 3,
+          "score": 0.2984172999858856
+        },
+        {
+          "layer": 15,
+          "head": 27,
+          "score": 0.2983204424381256
+        },
+        {
+          "layer": 4,
+          "head": 5,
+          "score": 0.29684996604919434
+        },
+        {
+          "layer": 8,
+          "head": 27,
+          "score": 0.29676347970962524
+        },
+        {
+          "layer": 2,
+          "head": 15,
+          "score": 0.2966685891151428
+        },
+        {
+          "layer": 9,
+          "head": 7,
+          "score": 0.2914843261241913
+        },
+        {
+          "layer": 7,
+          "head": 22,
+          "score": 0.2910429835319519
+        },
+        {
+          "layer": 0,
+          "head": 15,
+          "score": 0.2908129394054413
+        },
+        {
+          "layer": 11,
+          "head": 4,
+          "score": 0.28818628191947937
+        },
+        {
+          "layer": 14,
+          "head": 27,
+          "score": 0.28660157322883606
+        },
+        {
+          "layer": 4,
+          "head": 11,
+          "score": 0.28643766045570374
+        },
+        {
+          "layer": 15,
+          "head": 2,
+          "score": 0.28537553548812866
+        },
+        {
+          "layer": 6,
+          "head": 16,
+          "score": 0.2847983241081238
+        },
+        {
+          "layer": 3,
+          "head": 0,
+          "score": 0.28269293904304504
+        },
+        {
+          "layer": 14,
+          "head": 1,
+          "score": 0.2826634645462036
+        },
+        {
+          "layer": 4,
+          "head": 10,
+          "score": 0.2820899486541748
+        },
+        {
+          "layer": 8,
+          "head": 4,
+          "score": 0.2820240557193756
+        },
+        {
+          "layer": 3,
+          "head": 15,
+          "score": 0.2790173292160034
+        }
+      ],
+      "head_pool": [
+        [
+          5,
+          10
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          1,
+          23
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          8,
+          23
+        ],
+        [
+          7,
+          25
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          15
+        ],
+        [
+          4,
+          19
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          2,
+          26
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          1,
+          21
+        ],
+        [
+          7,
+          26
+        ],
+        [
+          5,
+          22
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          7,
+          24
+        ],
+        [
+          7,
+          23
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          6,
+          27
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          7,
+          27
+        ],
+        [
+          10,
+          21
+        ],
+        [
+          6,
+          31
+        ],
+        [
+          3,
+          27
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          4,
+          15
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          23
+        ],
+        [
+          8,
+          22
+        ],
+        [
+          6,
+          30
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          7,
+          21
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          15,
+          0
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          15,
+          27
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          8,
+          27
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          7,
+          22
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          14,
+          27
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          15,
+          2
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          3,
+          15
+        ]
+      ],
+      "head_set_method": "query_rerank_generate"
+    }
+  ],
+  "global_top64_heads": [
+    [
+      10,
+      26
+    ],
+    [
+      8,
+      20
+    ],
+    [
+      8,
+      13
+    ],
+    [
+      8,
+      17
+    ],
+    [
+      10,
+      13
+    ],
+    [
+      8,
+      21
+    ],
+    [
+      12,
+      13
+    ],
+    [
+      10,
+      14
+    ],
+    [
+      5,
+      9
+    ],
+    [
+      10,
+      1
+    ],
+    [
+      10,
+      9
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      7,
+      12
+    ],
+    [
+      10,
+      15
+    ],
+    [
+      12,
+      15
+    ],
+    [
+      6,
+      11
+    ],
+    [
+      8,
+      31
+    ],
+    [
+      5,
+      11
+    ],
+    [
+      12,
+      2
+    ],
+    [
+      10,
+      20
+    ],
+    [
+      10,
+      23
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      14,
+      22
+    ],
+    [
+      1,
+      23
+    ],
+    [
+      8,
+      19
+    ],
+    [
+      12,
+      0
+    ],
+    [
+      8,
+      24
+    ],
+    [
+      10,
+      22
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      10,
+      24
+    ],
+    [
+      13,
+      20
+    ],
+    [
+      13,
+      11
+    ],
+    [
+      2,
+      20
+    ],
+    [
+      4,
+      16
+    ],
+    [
+      11,
+      4
+    ],
+    [
+      6,
+      9
+    ],
+    [
+      14,
+      14
+    ],
+    [
+      7,
+      22
+    ],
+    [
+      13,
+      10
+    ],
+    [
+      7,
+      21
+    ],
+    [
+      14,
+      11
+    ],
+    [
+      14,
+      26
+    ],
+    [
+      10,
+      30
+    ],
+    [
+      11,
+      5
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      9,
+      24
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      11,
+      18
+    ],
+    [
+      8,
+      30
+    ],
+    [
+      11,
+      22
+    ],
+    [
+      8,
+      14
+    ],
+    [
+      9,
+      21
+    ],
+    [
+      11,
+      12
+    ],
+    [
+      10,
+      25
+    ],
+    [
+      14,
+      15
+    ],
+    [
+      8,
+      12
+    ],
+    [
+      15,
+      30
+    ],
+    [
+      8,
+      0
+    ],
+    [
+      10,
+      21
+    ],
+    [
+      14,
+      27
+    ],
+    [
+      6,
+      31
+    ],
+    [
+      14,
+      21
+    ],
+    [
+      15,
+      29
+    ]
+  ],
+  "clustering_feature": "head_profile_top64",
+  "clustering_method": "umap_hdbscan",
+  "clustering_method_meta": {
+    "resolved_method": "umap_hdbscan",
+    "umap_dim": 16,
+    "min_cluster_size": 31,
+    "hdbscan_raw_clusters": 3,
+    "hdbscan_final_clusters": 3,
+    "hdbscan_noise_points": 5
+  },
+  "head_set_method": "query_rerank_generate",
+  "selection_meta": {
+    "method": "simple_anchor_backup_rescue_select",
+    "anchor": "1",
+    "support": {
+      "0": 0.332,
+      "1": 0.624,
+      "2": 0.472
+    },
+    "avg_single": {
+      "0": 0.11692272871732712,
+      "1": 0.31080591678619385,
+      "2": 0.2296396791934967
+    },
+    "kept": [
+      "1",
+      "2"
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "reason": "anchor_cluster",
+        "anchor": "1",
+        "anchor_avg_single": 0.31080591678619385,
+        "anchor_support": 0.624,
+        "selected": [
+          "1"
+        ]
+      },
+      {
+        "step": 1,
+        "reason": "add_backup_cluster",
+        "cluster": "2",
+        "support": 0.472,
+        "avg_single": 0.2296396791934967,
+        "delta": 0.0226515531539917,
+        "selected": [
+          "1",
+          "2"
+        ]
+      },
+      {
+        "step": 2,
+        "reason": "stop_no_rescue_cluster",
+        "selected": [
+          "1",
+          "2"
+        ],
+        "avg_ndcg": 0.33345746994018555,
+        "candidates": [
+          {
+            "cluster": "0",
+            "rescue_support": 0.106,
+            "rescue_gain": 0.47347813844680786,
+            "overall_gain": -0.011290818452835083
+          }
+        ]
+      }
+    ],
+    "orig_clusters": [
+      "0",
+      "1",
+      "2"
+    ]
+  }
+}

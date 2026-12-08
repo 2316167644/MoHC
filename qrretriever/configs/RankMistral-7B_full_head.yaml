@@ -1,0 +1,6 @@
+# Default configuration for RankMistral-7B (Full Heads)
+# RankMistral-7B is a fine-tuned version of Mistral-7B-Instruct for ranking tasks
+
+attn_head_set: "full_heads"
+model_base_class: "RankMistral-7B"
+model_name_or_path: "model/rankmistral-7b"
