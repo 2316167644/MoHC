@@ -4,7 +4,7 @@ Reference implementation of **MoHC**, a query-adaptive mixture over complementar
 
 MoHC scores documents from the query-to-document attention. Offline, it clusters queries by their per-head reranking utility and keeps a small set of complementary head clusters; at inference it estimates each cluster's reliability from its ranking behaviour and softly fuses the two best cluster rankings (soft-top-2). No routing network is trained, and the same cluster file is shared across tasks.
 
-# Adapted from [https://github.com/princeton-pli/QRHead](https://github.com/princeton-pli/QRHead)
+##### Adapted from [https://github.com/princeton-pli/QRHead](https://github.com/princeton-pli/QRHead)
 
 ## Layout
 
@@ -41,9 +41,9 @@ Expected inputs:
 
 - **BEIR**: `<beir-input-dir>/<task>_bm25_top_100.json` (BM25 top-100 per query).
 - **Multi-hop QA**: `<qa-input-dir>/<task>_colbertv2_top_20.json`
-  (ColBERTv2 top-20; tasks: `2wikimultihopqa`, `hotpotqa`, `musique`).
+    (ColBERTv2 top-20; tasks: `2wikimultihopqa`, `hotpotqa`, `musique`).
 - **Offline clustering set**: a mixed-difficulty MS MARCO query file with cleaned positive labels and hard
-  negatives, used only by `cluster.py`.
+    negatives, used only by `cluster.py`.
 
 Model weights are loaded from the path in each config's `model_name_or_path` (a local directory or a Hugging Face hub id); adjust it to your setup.
 
