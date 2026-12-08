@@ -4,7 +4,7 @@ Reference implementation of **MoHC**, a query-adaptive mixture over complementar
 
 MoHC scores documents from the query-to-document attention. Offline, it clusters queries by their per-head reranking utility and keeps a small set of complementary head clusters; at inference it estimates each cluster's reliability from its ranking behaviour and softly fuses the two best cluster rankings (soft-top-2). No routing network is trained, and the same cluster file is shared across tasks.
 
-##### Adapted from [https://github.com/princeton-pli/QRHead](https://github.com/princeton-pli/QRHead)
+Adapted from [https://github.com/princeton-pli/QRHead](https://github.com/princeton-pli/QRHead)
 
 ## Layout
 
